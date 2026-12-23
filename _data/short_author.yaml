@@ -4,7 +4,11 @@ Ravichandran:2026iec:
   eprint: "2605.00124"
   archiveprefix: "arXiv"
   primaryclass: "gr-qc"
-  month: "4"
+  doi: "10.1103/br26-x8db"
+  journal: "Phys. Rev. D"
+  volume: "114"
+  number: "8"
+  pages: "084065"
   year: "2026"
   entrytype: "article"
 Islam:2026blk:
